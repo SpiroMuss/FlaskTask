@@ -7,3 +7,9 @@ class Base(DeclarativeBase):
 
 class Advertisement(Base):
     __tablename__ = 'advertisments'
+
+    id
+    header
+    comment
+    created_at
+    owner
